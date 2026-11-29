@@ -1,0 +1,7 @@
+,ms_per_request,ms_per_request,records_per_second,records_per_second
+,mean,std,mean,std
+batch_size,,,,
+1,35.97,,27.8,
+10,51.95,,192.48,
+100,86.15,,1160.77,
+1000,222.65,,4491.25,

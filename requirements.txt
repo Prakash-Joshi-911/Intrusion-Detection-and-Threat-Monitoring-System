@@ -1,0 +1,13 @@
+# Tested versions for running the API, dashboard, tests and latency experiment.
+# The model was trained in Colab with the versions in model_versions.txt.
+numpy
+pandas
+scikit-learn
+xgboost
+joblib
+fastapi
+uvicorn
+streamlit
+requests
+matplotlib
+httpx
