@@ -1,0 +1,10 @@
+role,label,folders,files,records,share_of_target_%
+heldout,DNS Spoofing,1,1,178898,
+heldout,DoS,4,38,7845117,
+heldout,Mirai,3,76,2634054,
+heldout,Web-based,6,6,24829,
+target,ARP Spoofing,1,2,307560,0.85
+target,Benign,1,4,1098191,3.04
+target,Brute Force,1,1,13064,0.04
+target,DDoS,12,176,33984450,94.16
+target,Reconnaissance,5,5,690534,1.91

@@ -1,0 +1,3 @@
+,IF_benign_fpr,classifier_benign_fpr,hybrid_benign_fpr
+mean,0.011,0.0972,0.1042
+std,0.0009,0.0005,0.0006

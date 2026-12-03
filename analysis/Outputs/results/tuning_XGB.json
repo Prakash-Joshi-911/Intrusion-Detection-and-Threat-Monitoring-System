@@ -1,0 +1,341 @@
+{
+ "trials": [
+  {
+   "params": {
+    "colsample_bytree": 0.749816047538945,
+    "learning_rate": 0.2678154091306088,
+    "max_depth": 11,
+    "n_estimators": 288,
+    "subsample": 0.8387400631785948
+   },
+   "val_macro_f1": 0.7834386493392034,
+   "seconds": 9.0
+  },
+  {
+   "params": {
+    "colsample_bytree": 0.7783331011414365,
+    "learning_rate": 0.03776558100889642,
+    "max_depth": 11,
+    "n_estimators": 472,
+    "subsample": 0.8404460046972835
+   },
+   "val_macro_f1": 0.7793538934541144,
+   "seconds": 14.7
+  },
+  {
+   "params": {
+    "colsample_bytree": 0.8832290311184181,
+    "learning_rate": 0.031456163175583855,
+    "max_depth": 5,
+    "n_estimators": 443,
+    "subsample": 0.9329770563201687
+   },
+   "val_macro_f1": 0.7208580889347045,
+   "seconds": 4.2
+  },
+  {
+   "params": {
+    "colsample_bytree": 0.6849356442713105,
+    "learning_rate": 0.045598044903929415,
+    "max_depth": 8,
+    "n_estimators": 260,
+    "subsample": 0.7216968971838151
+   },
+   "val_macro_f1": 0.7414078095780113,
+   "seconds": 4.6
+  },
+  {
+   "params": {
+    "colsample_bytree": 0.8099025726528951,
+    "learning_rate": 0.08110848199986004,
+    "max_depth": 4,
+    "n_estimators": 574,
+    "subsample": 0.8447411578889518
+   },
+   "val_macro_f1": 0.7321356822810554,
+   "seconds": 4.0
+  },
+  {
+   "params": {
+    "colsample_bytree": 0.6557975442608167,
+    "learning_rate": 0.05878491617603747,
+    "max_depth": 6,
+    "n_estimators": 463,
+    "subsample": 0.8056937753654446
+   },
+   "val_macro_f1": 0.7436433736392474,
+   "seconds": 5.1
+  },
+  {
+   "params": {
+    "colsample_bytree": 0.836965827544817,
+    "learning_rate": 0.033386559524717176,
+    "max_depth": 6,
+    "n_estimators": 234,
+    "subsample": 0.6682096494749166
+   },
+   "val_macro_f1": 0.7180337597125102,
+   "seconds": 3.1
+  },
+  {
+   "params": {
+    "colsample_bytree": 0.6260206371941118,
+    "learning_rate": 0.26669003721056783,
+    "max_depth": 5,
+    "n_estimators": 364,
+    "subsample": 0.6063865008880857
+   },
+   "val_macro_f1": 0.7586531882297016,
+   "seconds": 3.1
+  },
+  {
+   "params": {
+    "colsample_bytree": 0.6923575302488596,
+    "learning_rate": 0.05225727035762735,
+    "max_depth": 10,
+    "n_estimators": 527,
+    "subsample": 0.798070764044508
+   },
+   "val_macro_f1": 0.7809180003863535,
+   "seconds": 13.3
+  },
+  {
+   "params": {
+    "colsample_bytree": 0.6137554084460873,
+    "learning_rate": 0.24346787027911504,
+    "max_depth": 7,
+    "n_estimators": 149,
+    "subsample": 0.8650089137415928
+   },
+   "val_macro_f1": 0.7587933945343189,
+   "seconds": 2.1
+  },
+  {
+   "params": {
+    "colsample_bytree": 0.7246844304357644,
+    "learning_rate": 0.09935489664217143,
+    "max_depth": 7,
+    "n_estimators": 409,
+    "subsample": 0.6125253169822235
+   },
+   "val_macro_f1": 0.7696640307149991,
+   "seconds": 5.6
+  },
+  {
+   "params": {
+    "colsample_bytree": 0.9369139098379994,
+    "learning_rate": 0.08450363444924444,
+    "max_depth": 7,
+    "n_estimators": 369,
+    "subsample": 0.8909087983425683
+   },
+   "val_macro_f1": 0.7636074764970677,
+   "seconds": 5.2
+  },
+  {
+   "params": {
+    "colsample_bytree": 0.7306163075223342,
+    "learning_rate": 0.11157457188765472,
+    "max_depth": 12,
+    "n_estimators": 289,
+    "subsample": 0.7301321323053057
+   },
+   "val_macro_f1": 0.7829564059548716,
+   "seconds": 11.1
+  },
+  {
+   "params": {
+    "colsample_bytree": 0.7554709158757928,
+    "learning_rate": 0.05603640771321204,
+    "max_depth": 8,
+    "n_estimators": 379,
+    "subsample": 0.7427013306774357
+   },
+   "val_macro_f1": 0.7624175771771965,
+   "seconds": 6.1
+  },
+  {
+   "params": {
+    "colsample_bytree": 0.7123738038749523,
+    "learning_rate": 0.10466882235417663,
+    "max_depth": 12,
+    "n_estimators": 256,
+    "subsample": 0.9208787923016158
+   },
+   "val_macro_f1": 0.782985626961792,
+   "seconds": 9.4
+  },
+  {
+   "params": {
+    "colsample_bytree": 0.6298202574719083,
+    "learning_rate": 0.2910772018236218,
+    "max_depth": 11,
+    "n_estimators": 228,
+    "subsample": 0.679486272613669
+   },
+   "val_macro_f1": 0.7828765480820558,
+   "seconds": 7.1
+  },
+  {
+   "params": {
+    "colsample_bytree": 0.602208846849441,
+    "learning_rate": 0.19614745753554122,
+    "max_depth": 4,
+    "n_estimators": 491,
+    "subsample": 0.8916028672163949
+   },
+   "val_macro_f1": 0.7429703759834885,
+   "seconds": 3.7
+  },
+  {
+   "params": {
+    "colsample_bytree": 0.9085081386743783,
+    "learning_rate": 0.03557672005672578,
+    "max_depth": 10,
+    "n_estimators": 140,
+    "subsample": 0.9659838702175123
+   },
+   "val_macro_f1": 0.7243982407552625,
+   "seconds": 4.1
+  },
+  {
+   "params": {
+    "colsample_bytree": 0.9400154311159197,
+    "learning_rate": 0.0844446089444724,
+    "max_depth": 4,
+    "n_estimators": 147,
+    "subsample": 0.7483273008793065
+   },
+   "val_macro_f1": 0.7100935528650548,
+   "seconds": 1.3
+  },
+  {
+   "params": {
+    "colsample_bytree": 0.8675365010654429,
+    "learning_rate": 0.13900922156175796,
+    "max_depth": 11,
+    "n_estimators": 313,
+    "subsample": 0.9548850970305306
+   },
+   "val_macro_f1": 0.785823195575883,
+   "seconds": 9.5
+  },
+  {
+   "params": {
+    "colsample_bytree": 0.7888859700647797,
+    "learning_rate": 0.0395107706557653,
+    "max_depth": 6,
+    "n_estimators": 356,
+    "subsample": 0.8886918084659492
+   },
+   "val_macro_f1": 0.7296028595331172,
+   "seconds": 4.1
+  },
+  {
+   "params": {
+    "colsample_bytree": 0.6943939678995823,
+    "learning_rate": 0.05409904236208291,
+    "max_depth": 12,
+    "n_estimators": 306,
+    "subsample": 0.7710164073434198
+   },
+   "val_macro_f1": 0.7799676700675329,
+   "seconds": 11.9
+  },
+  {
+   "params": {
+    "colsample_bytree": 0.610167650697638,
+    "learning_rate": 0.03846030125675069,
+    "max_depth": 10,
+    "n_estimators": 340,
+    "subsample": 0.7257423924305306
+   },
+   "val_macro_f1": 0.765323861548424,
+   "seconds": 8.5
+  },
+  {
+   "params": {
+    "colsample_bytree": 0.8034282764658811,
+    "learning_rate": 0.24248659134486092,
+    "max_depth": 10,
+    "n_estimators": 330,
+    "subsample": 0.7641531692142519
+   },
+   "val_macro_f1": 0.779739476012691,
+   "seconds": 8.5
+  },
+  {
+   "params": {
+    "colsample_bytree": 0.9022204554172195,
+    "learning_rate": 0.050806516647893755,
+    "max_depth": 10,
+    "n_estimators": 286,
+    "subsample": 0.8779139732158818
+   },
+   "val_macro_f1": 0.765863189352524,
+   "seconds": 7.4
+  },
+  {
+   "params": {
+    "colsample_bytree": 0.9521871356061031,
+    "learning_rate": 0.12632092664878633,
+    "max_depth": 12,
+    "n_estimators": 600,
+    "subsample": 0.9485842360750871
+   },
+   "val_macro_f1": 0.7864583337573237,
+   "seconds": 19.1
+  },
+  {
+   "params": {
+    "colsample_bytree": 0.9214688307596458,
+    "learning_rate": 0.046098979728375046,
+    "max_depth": 10,
+    "n_estimators": 447,
+    "subsample": 0.7425191352307899
+   },
+   "val_macro_f1": 0.7778923766739816,
+   "seconds": 11.7
+  },
+  {
+   "params": {
+    "colsample_bytree": 0.9627313766183017,
+    "learning_rate": 0.05613755636231957,
+    "max_depth": 12,
+    "n_estimators": 215,
+    "subsample": 0.7410275425336676
+   },
+   "val_macro_f1": 0.7769926166212904,
+   "seconds": 8.5
+  },
+  {
+   "params": {
+    "colsample_bytree": 0.7219125032632117,
+    "learning_rate": 0.04383056892378045,
+    "max_depth": 12,
+    "n_estimators": 417,
+    "subsample": 0.6888431241882921
+   },
+   "val_macro_f1": 0.7831011159699692,
+   "seconds": 16.3
+  },
+  {
+   "params": {
+    "colsample_bytree": 0.6479461469334731,
+    "learning_rate": 0.06527342871386312,
+    "max_depth": 9,
+    "n_estimators": 259,
+    "subsample": 0.8075162486973464
+   },
+   "val_macro_f1": 0.7646049240341153,
+   "seconds": 5.6
+  }
+ ],
+ "best": {
+  "colsample_bytree": 0.9521871356061031,
+  "learning_rate": 0.12632092664878633,
+  "max_depth": 12,
+  "n_estimators": 600,
+  "subsample": 0.9485842360750871
+ }
+}

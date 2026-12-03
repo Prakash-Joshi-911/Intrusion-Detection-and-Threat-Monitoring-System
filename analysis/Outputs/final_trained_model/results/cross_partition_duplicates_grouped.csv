@@ -1,0 +1,10 @@
+partition,label,removed
+test,ARP Spoofing,101
+test,Benign,144
+test,Brute Force,2
+test,DDoS,1801
+test,Reconnaissance,225
+val,ARP Spoofing,167
+val,Benign,130
+val,DDoS,1754
+val,Reconnaissance,387

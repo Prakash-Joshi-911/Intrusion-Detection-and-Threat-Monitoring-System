@@ -1,0 +1,19 @@
+level,group,IF,classifier,hybrid
+family,DNS Spoofing,0.1579 ± 0.0339,0.8513 ± 0.0022,0.8517 ± 0.0022
+family,DoS,0.6439 ± 0.0472,1.0 ± 0.0,1.0 ± 0.0
+family,Mirai,0.9443 ± 0.0366,1.0 ± 0.0,1.0 ± 0.0
+family,Web-based,0.0777 ± 0.0114,0.7357 ± 0.0019,0.7475 ± 0.0021
+subtype,Backdoor_Malware,0.0895 ± 0.0122,0.7535 ± 0.0022,0.7701 ± 0.0022
+subtype,BrowserHijacking,0.0517 ± 0.0067,0.762 ± 0.0029,0.7637 ± 0.0026
+subtype,CommandInjection,0.0749 ± 0.0086,0.6178 ± 0.0047,0.6378 ± 0.0059
+subtype,DNS_Spoofing,0.1579 ± 0.0339,0.8513 ± 0.0022,0.8517 ± 0.0022
+subtype,DoS-HTTP_Flood,0.8576 ± 0.0424,0.9999 ± 0.0,0.9999 ± 0.0
+subtype,DoS-SYN_Flood,0.7609 ± 0.162,1.0 ± 0.0,1.0 ± 0.0
+subtype,DoS-TCP_Flood,0.0225 ± 0.0033,1.0 ± 0.0,1.0 ± 0.0
+subtype,DoS-UDP_Flood,0.9347 ± 0.043,1.0 ± 0.0,1.0 ± 0.0
+subtype,Mirai-greeth_flood,0.9378 ± 0.0511,1.0 ± 0.0,1.0 ± 0.0
+subtype,Mirai-greip_flood,0.903 ± 0.058,1.0 ± 0.0,1.0 ± 0.0
+subtype,Mirai-udpplain,0.9921 ± 0.0038,1.0 ± 0.0,1.0 ± 0.0
+subtype,SqlInjection,0.0858 ± 0.0228,0.8397 ± 0.0012,0.8425 ± 0.0013
+subtype,Uploading_Attack,0.1252 ± 0.015,0.7281 ± 0.0052,0.7551 ± 0.0044
+subtype,XSS,0.0845 ± 0.0108,0.7067 ± 0.0052,0.7258 ± 0.0039

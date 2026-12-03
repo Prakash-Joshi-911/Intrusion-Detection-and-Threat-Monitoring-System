@@ -1,0 +1,10 @@
+label,heldout,test,train,val
+ARP Spoofing,0,56110,168926,56109
+Benign,0,100000,199999,100000
+Brute Force,0,2513,7837,2512
+DDoS,0,99776,199947,99776
+DNS Spoofing,20000,0,0,0
+DoS,79981,0,0,0
+Mirai,59964,0,0,0
+Reconnaissance,0,98672,198773,98670
+Web-based,24733,0,0,0

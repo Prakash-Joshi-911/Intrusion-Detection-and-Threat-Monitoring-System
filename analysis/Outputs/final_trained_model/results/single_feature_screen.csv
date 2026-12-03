@@ -1,0 +1,37 @@
+feature,val_macro_f1
+HTTPS,0.428
+Header_Length,0.417
+ack_count,0.4
+ack_flag_number,0.345
+Max,0.344
+Tot sum,0.337
+Time_To_Live,0.328
+Min,0.326
+syn_flag_number,0.275
+Std,0.268
+Variance,0.268
+syn_count,0.263
+AVG,0.241
+psh_flag_number,0.241
+rst_flag_number,0.224
+IAT,0.218
+rst_count,0.212
+Rate,0.21
+Protocol Type,0.208
+Number,0.206
+HTTP,0.203
+TCP,0.202
+fin_flag_number,0.192
+fin_count,0.181
+ARP,0.149
+UDP,0.147
+ICMP,0.142
+DNS,0.133
+SSH,0.117
+Telnet,0.09
+SMTP,0.089
+ece_flag_number,0.089
+cwr_flag_number,0.088
+DHCP,0.066
+IGMP,0.057
+IRC,0.006

@@ -1,0 +1,11 @@
+file,records,original_order,shuffled_order
+DDoS-HTTP_Flood-.pcap.csv,16904,0.498,-0.004
+DDoS-SlowLoris.pcap.csv,14055,0.435,0.001
+DictionaryBruteForce.pcap.csv,7837,0.337,0.001
+MITM-ArpSpoofing.pcap.csv,136987,0.43,0.0
+MITM-ArpSpoofing1.pcap.csv,31939,0.294,-0.001
+Recon-HostDiscovery.pcap.csv,49757,0.394,0.001
+Recon-OSScan.pcap.csv,49757,0.36,0.001
+Recon-PingSweep.pcap.csv,1357,0.394,-0.011
+Recon-PortScan.pcap.csv,48145,0.374,0.002
+VulnerabilityScan.pcap.csv,49757,0.309,0.002

@@ -2,6 +2,10 @@
 
 This folder contains the local prototype: a FastAPI detection service, a Streamlit monitoring dashboard, a functional test script and the latency experiment (E5). Model training (E1 to E4) is done in Google Colab with the notebook in `../Notebooks`.
 
+Dataset: [click-here](https://drive.google.com/file/d/1gzbdyh5SAwmDiAp3HXCB7n3Q-B0kNAD_/view?usp=sharing)
+
+> Dataset sise is **1.33GB** so that it is hard to upload whole file in github
+
 ## Contents
 
 | File | Purpose |
@@ -15,6 +19,7 @@ This folder contains the local prototype: a FastAPI detection service, a Streaml
 | `replay.csv` | 2,400 held-out CICIoT2023 records used by the dashboard and tests |
 | `requirements.txt` | Tested package versions |
 | `model_versions.txt` | Package versions used for training in Colab |
+| `analysis` | It contains the results of notebook and diagrams used in the discretion |
 
 ## Prerequisites
 
